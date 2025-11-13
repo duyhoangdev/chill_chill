@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "n_rows": 100000,
+    "n_cols": 9,
+    "columns": [
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "smoking_history",
+      "bmi",
+      "HbA1c_level",
+      "blood_glucose_level",
+      "diabetes"
+    ],
+    "dtypes": {
+      "gender": "object",
+      "age": "float64",
+      "hypertension": "int64",
+      "heart_disease": "int64",
+      "smoking_history": "object",
+      "bmi": "float64",
+      "HbA1c_level": "float64",
+      "blood_glucose_level": "int64",
+      "diabetes": "int64"
+    },
+    "missing_per_col": {
+      "gender": 0,
+      "age": 0,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "smoking_history": 0,
+      "bmi": 0,
+      "HbA1c_level": 0,
+      "blood_glucose_level": 0,
+      "diabetes": 0
+    }
+  },
+  "metrics_threshold_0.5": {
+    "roc_auc": 0.9629520893603343,
+    "average_precision": 0.8209390953897968,
+    "precision_class0": 0.9889895979074153,
+    "recall_class0": 0.8884153005464481,
+    "f1_class0": 0.936008520682806,
+    "precision_class1": 0.42656557146868856,
+    "recall_class1": 0.8935294117647059,
+    "f1_class1": 0.577456757270481
+  },
+  "classification_report_0.5": "              precision    recall  f1-score   support\n\n           0     0.9890    0.8884    0.9360     18300\n           1     0.4266    0.8935    0.5775      1700\n\n    accuracy                         0.8889     20000\n   macro avg     0.7078    0.8910    0.7567     20000\nweighted avg     0.9412    0.8889    0.9055     20000\n",
+  "confusion_matrix_0.5": [
+    [
+      16258,
+      2042
+    ],
+    [
+      181,
+      1519
+    ]
+  ],
+  "best_threshold": 0.44999999999999996,
+  "best_threshold_class1_precision": 0.3955033214103219,
+  "best_threshold_class1_recall": 0.9105882352941177,
+  "best_threshold_f1_class1": 0.5514784467402921
+}
